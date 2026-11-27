@@ -1,46 +1,26 @@
-<!-- Animated terminal-style banner -->
-![banner](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&pause=1000&color=00FF9C&center=true&vCenter=true&width=800&lines=Hi+there%2C+I'm+Teo+Can!;Cybersecurity+Enthusiast+%7C+MIS+Student;Raspberry+Pi+%26+Network+Security+Explorer;IT%2FOT+Systems+and+Automation+Learner;Building%2C+Breaking+and+Learning+Every+Day...)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <img alt="Teo Can Kocagül" src="assets/hero-light.svg" width="100%">
+</picture>
 
----
+I'm Teo. I study Management Information Systems at Dokuz Eylül University and graduate in 2027. My time splits between security work and a game I'm making with my friend Dora at our studio, Ashwolf Interactive. Originally from Germany, based in Türkiye.
 
-🎓 I'm a 4rd-year Management Information Systems student at Dokuz Eylül University  
-🛡️ Passionate about **IT/OT Cybersecurity**, networks, and automation systems  
-🏋️‍♂️ Deeply interested in **fitness**, **supplementation**, and **hormone research**
+### Building
 
----
+**Our first game.** A first-person co-op business sim for one to four players, made in Unity for Windows and Mac and headed for Steam and Epic. There are two of us and no release date yet.
 
-### 🌱 Currently Learning
-- Python,JS
-- IT/OT Cybersecurity  
-- Network Security  
-- Cloud Security 
+**A local code security auditor.** My graduation project. It's a desktop app that reviews a codebase and reports security problems without the code ever leaving the machine. Rust and Tauri for the app, and an open model I'm fine-tuning on data from my own lab.
 
----
+**Network incident triage.** A decision support system that ranks network events such as DDoS attempts and traffic spikes by risk and shows how they trend over months. Node.js, Express and MySQL. [Source](https://github.com/teocanKS/kdsagolayproje)
 
-### ⚙️ Tech Stack
-![Linux](https://img.shields.io/badge/-Linux-333?style=flat&logo=linux)
-![Python](https://img.shields.io/badge/-Python-333?style=flat&logo=python)
-![SQL](https://img.shields.io/badge/-SQL-333?style=flat&logo=postgresql)
-![HTML](https://img.shields.io/badge/-HTML5-333?style=flat&logo=html5)
-![CSS](https://img.shields.io/badge/-CSS3-333?style=flat&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-333?style=flat&logo=javascript)
+### Security
 
----
+I work as an intern running AI-assisted penetration tests and writing up the findings against OWASP. The problems I care most about live in code: leaked secrets, injection, outdated dependencies. I also keep an eye on IT/OT, where a bug can move something physical.
 
-### 📫 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/teocankocagul)
-[![Twitter (X)](https://img.shields.io/badge/-Twitter-black?logo=x&logoColor=white)](https://x.com/teocanKS)
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?logo=github&logoColor=white)](https://github.com/teocanKS)
+### Tools
 
----
+C# and Unity, Python, JavaScript and Node.js, SQL, Rust (still new to me), Linux and Git. I also run the infrastructure behind my own projects, from hosting and DNS to email and payments.
 
-### 🧠 About Me
-- 🇩🇪 Originally from **Germany**, currently studying in **Türkiye** 🇹🇷  
-- 🎓 MIS student exploring the edge of IT and operational technology security  
-- 💡 Always exploring the intersection of technology & security  
-- 🔧 Love building and learning from real-world technical projects  
-- ⚡ Fueled by **PeakATP and creatine**
+### Contact
 
----
-
-⭐ *"Learning to secure the systems that shape our world."*
+Find me at [teocan.com](https://teocan.com), on [LinkedIn](https://www.linkedin.com/in/teocankocagul) or [X](https://x.com/teocanKS), or email teo@teocan.com.
